@@ -322,6 +322,14 @@
   .spd{position:absolute;left:clamp(16px,2.6vw,38px);bottom:clamp(12px,2vw,30px);z-index:1;display:flex;align-items:baseline;gap:.25em;color:#fff;font-size:clamp(13px,1.4vw,22px);font-weight:600;text-shadow:0 1px 8px rgba(0,0,0,.4);pointer-events:none}
   .spd b{font-size:4.4em;font-weight:800;letter-spacing:-.05em;line-height:.85;font-variant-numeric:tabular-nums}
 </style>
+<style>.refs-n{max-width:62ch;margin:0 0 22px;font-size:17px;line-height:1.55;opacity:.88}.susp .refs-t{font-size:clamp(22px,2vw,30px);letter-spacing:0;text-transform:none;opacity:1;font-weight:600;margin-bottom:10px}@media(max-width:640px){.refs-n{font-size:15px;margin-bottom:16px}}.refs{position:relative;z-index:42;background:var(--ink);padding:30px 32px 56px}.refs-in{max-width:1280px;margin:0 auto}.refs-t{font-size:14px;letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin:0 0 14px}
+.refs-row{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.ref{display:block;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;width:100%;min-width:0}.ref-b{display:block;position:relative;width:100%;padding:0;border:0;aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:#000;cursor:pointer}
+.ref-b img,.ref-b video,.ref-b iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}.ref-b video{object-fit:contain;background:#000}.ref-b:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.ref-p{position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:rgba(0,0,0,.55)}.ref-p:after{content:"";position:absolute;left:22px;top:17px;border-left:17px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent}
+.ref b{display:block;margin-top:10px;font-size:17px;line-height:1.25;font-weight:600}.ref span.w{display:block;font-size:14px;opacity:.72;margin-top:2px}
+@media(max-width:640px){.refs{padding:18px 16px 34px}.refs-t{font-size:12px;margin-bottom:10px}.refs-row{gap:8px}.ref-b{aspect-ratio:4/5;border-radius:9px}.ref-p{width:36px;height:36px;margin:-18px 0 0 -18px}.ref-p:after{left:14px;top:11px;border-left-width:11px;border-top-width:7px;border-bottom-width:7px}.ref b{font-size:13px;margin-top:7px}.ref span.w{font-size:12px}
+.ref.on{grid-column:1/-1;order:-1}.ref.on .ref-b{aspect-ratio:16/9}}.refs-row.tall{max-width:940px}.tall .ref-b{aspect-ratio:9/16}@media(max-width:640px){.tall .ref.on .ref-b{aspect-ratio:9/16;max-height:78vh;margin:0 auto}}</style>
+<style>.bigp{display:inline-block;margin:16px 0 0;padding:7px 14px;border:1px solid currentColor;border-radius:99px;font-size:13px;line-height:1.3;opacity:.8}.bigp{margin-top:10px;padding:5px 11px;font-size:12px}/*fullpic: whole picture at every desktop width*/@media(min-width:641px){html .shot .frame,html.st .shot .frame,html #c1 .frame,html #c2 .frame,html #c3 .frame,html.st #c1 .frame,html.st #c2 .frame,html.st #c3 .frame{height:auto!important;aspect-ratio:3/2!important;max-height:none!important}}</style>
 </head>
 <body>
 <canvas id="snowfx" aria-hidden="true"></canvas><div id="llayer" aria-hidden="true"><div id="leaf"><div class="bank"><img src="img/icon.png?v=2" alt=""></div></div></div>
@@ -375,9 +383,10 @@
   <div class="words">
     <div class="eyebrow r">Idea 01</div>
     <h2 class="r d1">Teaching a wheel <span class="it">to skydive.</span></h2>
-    <p class="line r d2">Pushing a Vossen wheel out of the back of a plane and diving out after it. Spinning through the clouds side by side.</p>
+    <p class="line r d2">Pushing a Vossen wheel out of the back of a plane and diving out after it. Spinning through the clouds side by side.</p><p class="bigp r d2">A bigger project, with its own budget</p>
   </div>
   <div class="frame"><img src="img/c1.jpg?v=1" alt="Callie in freefall beside a silver Vossen wheel, a skydiving plane above them" loading="lazy"><div class="spd" aria-hidden="true"><b id="spd">120</b><span>mph</span></div><div class="cover"></div></div>
+  <div class="refs"><div class="refs-in"><p class="refs-t">As seen on</p><div class="refs-row tall"><div class="ref"><div class="ref-b" role="button" tabindex="0" aria-label="Play A golf cart" data-v="media/golfcart.mp4"><img src="media/golfcart.jpg" alt="" loading="lazy"><span class="ref-p"></span></div><b>A golf cart</b></div><div class="ref"><div class="ref-b" role="button" tabindex="0" aria-label="Play A convertible" data-v="media/redcar.mp4"><img src="media/redcar.jpg" alt="" loading="lazy"><span class="ref-p"></span></div><b>A convertible</b></div><div class="ref"><div class="ref-b" role="button" tabindex="0" aria-label="Play Dinner for 6" data-v="media/dinner.mp4"><img src="media/dinner.jpg" alt="" loading="lazy"><span class="ref-p"></span></div><b>Dinner for 6</b></div></div></div></div>
 </section>
 
 <section class="slide shot" id="c2">
@@ -393,7 +402,7 @@
   <div class="words">
     <div class="eyebrow r">Idea 03</div>
     <h2 class="r d1">The best way <span class="it">to get picked up.</span></h2>
-    <p class="line r d2">Jumping at sunset, then walking over to a supercar on a fresh set of Vossens and dropping my parachute beside it. Sliding into the driver's seat with my hair still a mess, and driving off before anyone can ask where I came from.</p>
+    <p class="line r d2">Jumping at sunset, then walking over to a supercar on a fresh set of Vossens and dropping my parachute inside of it. Sliding into the driver's seat with my hair still a mess, and driving off before anyone can ask where I came from.</p>
   </div>
   <div class="frame"><img src="img/c3.jpg?v=6" alt="Callie laughing in the open door of a black supercar on Vossen wheels, her parachute left on the tarmac" loading="lazy"><div class="cover"></div></div>
 </section>
@@ -616,5 +625,11 @@ stg.addEventListener('touchmove',function(e){var t=e.touches[0];if(hz===null&&(M
 (function t(){var h=innerHeight,r=pin.getBoundingClientRect(),p=WCL(-r.top/(r.height-h)),max=tr.scrollWidth-innerWidth;var tx=p*max;x+=(tx-x)*.12;tr.style.setProperty('--x',(-x)+'px');
 S.forEach(function(s){var b=s.getBoundingClientRect(),c=Math.abs(b.left+b.width/2-innerWidth/2)/innerWidth;var m=s.querySelector('.wf');if(m)m.style.setProperty('--k',(1-.12*WCL(c*1.6)).toFixed(3));var hh=s.querySelector('.wc');if(hh&&c<.3)hh.classList.add('in')});requestAnimationFrame(t)})()})();</script><script>(function(){var b=document.querySelector('.wbridge');if(!b)return;var W=[].slice.call(b.querySelectorAll('.wbw')),s=b.querySelector('.wbs');
 (function t(){var h=innerHeight,r=b.getBoundingClientRect(),p=Math.min(1,Math.max(0,(h*.92-r.top)/(h*.62)));W.forEach(function(w,i){var a=Math.min(1,Math.max(0,p*(W.length+1)-i));w.style.setProperty('--f',(.12+.88*a).toFixed(3))});s.style.setProperty('--u',Math.min(1,Math.max(0,p*1.25-.25)).toFixed(3));requestAnimationFrame(t)})()})();</script><script>(function(){var pin=document.querySelector('.w3-pin'),a=document.querySelector('.w3-arrow');if(!a)return;var after=document.querySelector('.w3-after');
-(function t(){var h=innerHeight,r=pin.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-h))),ra=after.getBoundingClientRect(),q=Math.min(1,Math.max(0,(h-ra.top)/(h*.6)));var d=Math.min(1,Math.max(0,(p-.86)/.14))*.55+q*.45;a.style.setProperty('--d',Math.min(1,d).toFixed(3));a.style.setProperty('--e',Math.min(1,Math.max(0,(d-.85)/.15)).toFixed(3));requestAnimationFrame(t)})()})();</script></body>
+(function t(){var h=innerHeight,r=pin.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-h))),ra=after.getBoundingClientRect(),q=Math.min(1,Math.max(0,(h-ra.top)/(h*.6)));var d=Math.min(1,Math.max(0,(p-.86)/.14))*.55+q*.45;a.style.setProperty('--d',Math.min(1,d).toFixed(3));a.style.setProperty('--e',Math.min(1,Math.max(0,(d-.85)/.15)).toFixed(3));requestAnimationFrame(t)})()})();</script><script>(function(){function stop(r){r.classList.remove('on');var b=r.querySelector('.ref-b');[].slice.call(b.querySelectorAll('video,iframe')).forEach(function(x){x.remove()});b.querySelector('.ref-p').style.display=''}
+[].slice.call(document.querySelectorAll('.ref-b')).forEach(function(b){function go(){var r=b.parentNode;if(r.classList.contains('on'))return;[].slice.call(document.querySelectorAll('.ref.on')).forEach(stop);r.classList.add('on');b.querySelector('.ref-p').style.display='none';var m;
+if(b.dataset.yt){m=document.createElement('iframe');m.style.opacity=0;m.onload=function(){var f=this;setTimeout(function(){f.style.opacity=1},900)};m.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+(b.dataset.yt.indexOf('?')<0?'?':'&')+'autoplay=1&playsinline=1&rel=0';m.allow='autoplay; encrypted-media; fullscreen';m.allowFullscreen=true;m.title=b.getAttribute('aria-label')}
+else{m=document.createElement('video');m.src=b.dataset.v;m.muted=true;m.loop=true;m.controls=true;m.playsInline=true;m.setAttribute('playsinline','')}
+b.appendChild(m);if(m.play)m.play().catch(function(){})}
+b.addEventListener('click',go);b.addEventListener('keydown',function(e){if(e.target===b&&(e.key==='Enter'||e.key===' ')){e.preventDefault();go()}})})})();</script>
+</body>
 </html>
